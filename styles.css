@@ -1,0 +1,103 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --font: 'Inter', sans-serif;
+    --card-color: rgb(255, 255, 255);
+    --shadow-effect: 0 1px 0 #CCCCCC, 0 2px 0 #c9c9c9, 0 3px 0 #bbb, 0 4px 0 #b9b9b9, 0 5px 0 #aaa, 0 6px 1px rgba(0,0,0,.1), 0 0 5px rgba(0,0,0,.1), 0 1px 3px rgba(0,0,0,.3), 0 3px 5px rgba(0,0,0,.2), 0 5px 10px rgba(0,0,0,.25), 0 10px 10px rgba(0,0,0,.2), 0 20px 20px rgba(0,0,0,.15);
+}
+
+body {
+    background-image: url("vestrahorn-mountains-stokksnes-iceland.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    box-sizing: border-box;
+}
+
+h1 {
+    font-family: var(--font);
+    color: #ffffff;
+    text-align: center;
+    margin-top: 100px;
+    margin-bottom: 0;
+    font-size: 2.5rem;
+    text-shadow:  0 1px 0 #CCCCCC, 0 2px 0 #c9c9c9, 0 3px 0 #bbb, 0 4px 0 #b9b9b9, 0 5px 0 #aaa, 0 6px 1px rgba(0,0,0,.1), 0 0 5px rgba(0,0,0,.1), 0 1px 3px rgba(0,0,0,.3), 0 3px 5px rgba(0,0,0,.2), 0 5px 10px rgba(0,0,0,.25), 0 10px 10px rgba(0,0,0,.2), 0 20px 20px rgba(0,0,0,.15);
+}
+
+.wrapper {
+    display: flex;
+    justify-content: center;
+    max-width: 1200px;
+    padding: 80px 30px 0 30px;
+    margin: 0 auto;
+    gap: 50px;
+    height: 100vh;
+}
+
+.kelompok {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #ffffff38;
+    max-width: 370px;
+    max-height: 290px;
+    margin-top: 0;
+    border-radius: 25px;
+    padding: 18px;
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.123);
+}
+
+.kelompok h3 {
+    font-family: var(--font);
+    font-size: 1.6rem;
+}
+
+.kelompok span {
+    font-family: var(--font);
+    font-size: 4rem;
+    font-weight: bolder;
+    padding: 16px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 12px;
+    margin-bottom: 30px;
+}
+
+button  {
+    width: 54px;
+    height: 30px;
+    border: none;
+    border-radius: 35px;
+    font-family: var(--font);
+    transition: 0.2s ease-out;
+}
+
+#resetA, #resetB, #resetC, #resetD {
+    color: white;
+    background-color: red;
+}
+#resetA:hover, #resetB:hover, #resetC:hover, #resetD:hover {
+    color: red;
+    background-color: white;
+}
+
+button:hover {
+    background-color: green;
+    color: white;
+}
+
+footer {
+    width: 100%;
+    text-align: center;
+    margin: 60px 0;
+    color: white;
+}
